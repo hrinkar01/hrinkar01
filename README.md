@@ -1,44 +1,62 @@
-#  About Me:
-PROFILE: Hrinkar Bothra  <br>  📍  Location: Udaipur, India 🇮🇳    <br>  🎓 Education: B.Tech in CSE<br> 🛠️ Currently wokring on: [![Axion](https://github.com/hrinkar01/axion) <br> 🏆 Achievements: Smart India Hackathon [SIH'25, Hardware Edition], GITS'24 Ideathon <br>
+## About Me
+
+**PROFILE:** Hrinkar Bothra<br/>
+📍 **Location:** Udaipur, India 🇮🇳<br/>
+🎓 **Education:** B.Tech in Computer Science and Engineering<br/>
+🛠️ **Currently Working On:** [Axion](https://github.com/hrinkar01/axion)<br/>
+🌐 **Open Source Contributor:** [OWASP BLT](https://git.owaspblt.org/blt)<br/>
+🔍 **Interests:** Reverse Engineering, Hardware & Embedded Systems Hacking<br/>
+🏆 **Achievements:** Smart India Hackathon (SIH'25 – Hardware Edition), GITS'24 Ideathon
+
+## 🌐 Socials
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hrinkar-bothra-360093308/)
+[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:hrinkar16@gmail.com)
 
 
-## 🌐 Socials:
-[![linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hrinkar-bothra-360093308/)[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:hrinkar16@gmail.com) 
+<h1 align="center">🛠️ Tech Stack</h1>
 
-# 💻 Tech Stack:
-<div align="center">
-  <img src="https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue" alt="Python"/>
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow"/>
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch"/>
-  <img src="https://img.shields.io/badge/scikit_learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="Scikit Learn"/>
-  <img src="https://img.shields.io/badge/Pandas-2C2D72?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
-  <img src="https://img.shields.io/badge/Numpy-777BB4?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
-  <img src="https://img.shields.io/badge/OpenCV-27338e?style=for-the-badge&logo=OpenCV&logoColor=white" alt="OpenCV"/>
-</div>
+<p align="center">
+  <b>💻 Languages & AI / ML</b><br/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="36" alt="Python" title="Python" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" height="36" alt="C++" title="C++" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" height="36" alt="JavaScript" title="JavaScript" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/wasm/wasm-original.svg" height="36" alt="AssemblyScript" title="AssemblyScript" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" height="36" alt="PyTorch" title="PyTorch" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original.svg" height="36" alt="TensorFlow" title="TensorFlow" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" height="36" alt="Scikit-learn" title="Scikit-learn" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/keras/keras-original.svg" height="36" alt="Keras" title="Keras" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" height="36" alt="NumPy" title="NumPy" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/pandas/FFFFFF" height="36" alt="Pandas" title="Pandas" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" height="36" alt="Matplotlib" title="Matplotlib" />
+</p>
 
-<div align="center">
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
-  <img src="https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi" alt="FastAPI"/>
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=Streamlit&logoColor=white" alt="Streamlit"/>
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask"/>
-  <img src="https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
-  <img src="https://img.shields.io/badge/kubernetes-326ce5.svg?&style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes"/>
-  
-</div>
+<p align="center">
+  <b>🌐 Web, Backend & Cloud</b><br/>
+  <img src="https://cdn.simpleicons.org/nextdotjs/FFFFFF" height="36" alt="Next.js" title="Next.js" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" height="36" alt="React" title="React" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/django/44B78B" height="36" alt="Django" title="Django" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" height="36" alt="FastAPI" title="FastAPI" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/flask/FFFFFF" height="36" alt="Flask" title="Flask" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" height="36" alt="MongoDB" title="MongoDB" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg" height="36" alt="Supabase" title="Supabase" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-original.svg" height="36" alt="Firebase" title="Firebase" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" height="36" alt="MySQL" title="MySQL" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/vercel/FFFFFF" height="36" alt="Vercel" title="Vercel" />
+</p>
 
+<p align="center">
+  <b>⚙️ DevOps & Version Control</b><br/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" height="36" alt="Docker" title="Docker" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" height="36" alt="Git" title="Git" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/github/FFFFFF" height="36" alt="GitHub" title="GitHub" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/gitlab/gitlab-original.svg" height="36" alt="GitLab" title="GitLab" />
+</p>
 
-# 📊 GitHub Stats:
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=hrinkar01&theme=dark&hide_border=false"/>
-</div>
+<br/>
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=hrinkar01&style=for-the-badge&color=blueviolet&labelColor=black&label=VISITORS" alt="Profile Views"/>
-  <img src="https://img.shields.io/github/stars/hrinkar01?style=for-the-badge&color=yellow&labelColor=black&label=TOTAL%20STARS" alt="Stars"/>
-</div>
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=hrinkar01&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+<h2 align="center">📊 GITHUB ANALYTICS</h2>
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=hrinkar01&theme=radical&hide_border=true&background=0D1117&stroke=00FFFF&ring=00FFFF&fire=FFD700&currStreakLabel=00FFFF&sideLabels=00FFFF&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub Streak" />
+</p>
 
 ---
-
